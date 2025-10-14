@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6418","usuario puede agregar un producto al carrito","","Tue Oct 14 16:53:09 GMT-05:00 2025","passed","Tue Oct 14 16:53:15 GMT-05:00 2025","","addProduct.spec.ts","",""
+"","3565","Usuario inicia sesión, agrega un producto y completa la compra","","Tue Oct 14 16:53:09 GMT-05:00 2025","passed","Tue Oct 14 16:53:12 GMT-05:00 2025","","buyProduct.spec.ts","",""
+"","3696","usuario puede iniciar sesión","","Tue Oct 14 16:53:09 GMT-05:00 2025","passed","Tue Oct 14 16:53:13 GMT-05:00 2025","","login.spec.ts","",""

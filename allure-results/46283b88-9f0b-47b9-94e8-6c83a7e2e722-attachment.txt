@@ -1,0 +1,1 @@
+[2025-10-14T21:53:12.854Z] info: Compra completada.

@@ -1,0 +1,2 @@
+[2025-10-14T21:53:14.713Z] info: Dialog message: Product added.
+[2025-10-14T21:53:14.728Z] info: Producto "Nokia lumia 1520" agregado al carrito.
